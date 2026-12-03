@@ -19,12 +19,16 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "can.h"
+#include "dma.h"
+#include "tim.h"
+#include "usart.h"
 #include "gpio.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-#include "drv_can.h"
-#include "motor_pid.h"
+#include "drv_motor.h"
+#include "time_base.h"
+#include "dbus_rc.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -56,39 +60,6 @@ void SystemClock_Config(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-
-/* ===================== 电机反馈 + 速度环 PID ===================== */
-
-/* ---- Data Feedback ---- */
-volatile int16_t  Motor1_Speed_RPM    = 0;   /* 转子转速，单位 rpm，符号表示转向 */
-volatile int16_t  Motor1_Current      = 0;   /* 实际转矩电流，-16384 ~ 16384 */
-volatile uint32_t Motor1_Last_Rx_Tick = 0;   /* 最后一次收到反馈的时刻 */
-volatile uint8_t  Motor1_Online       = 0;   /* 是否已收到过反馈帧 */
-
-volatile float Target_RPM = 2000.0f;
-
-/* ---- PID控制器 ---- */
-PID_TypeDef Speed_PID;
-
-/**
- * @brief CAN 接收回调：解析 C620 的 0x201 反馈帧
- *
- * @param Rx_Buffer CAN接收信息的结构体
- */
-void Motor_Call_Back(struct Struct_CAN_Rx_Buffer *Rx_Buffer)
-{
-    /* 回传标识符 = 0x200 + 电调 ID，ID = 1 时就是 0x201 */
-    if (Rx_Buffer->Header.StdId == 0x201)
-    {
-        /* DATA[2..3]：转子转速，高字节在前 */
-        Motor1_Speed_RPM = (int16_t)((Rx_Buffer->Data[2] << 8) | Rx_Buffer->Data[3]);
-        /* DATA[4..5]：实际转矩电流 */
-        Motor1_Current   = (int16_t)((Rx_Buffer->Data[4] << 8) | Rx_Buffer->Data[5]);
-
-        Motor1_Last_Rx_Tick = HAL_GetTick();
-        Motor1_Online       = 1;
-    }
-}
 /* USER CODE END 0 */
 
 /**
@@ -120,54 +91,26 @@ int main(void)
 
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
+  MX_DMA_Init();
   MX_CAN1_Init();
+  MX_TIM1_Init();
+  MX_USART3_UART_Init();
+  MX_USART1_UART_Init();
   /* USER CODE BEGIN 2 */
-  CAN_Filter_Mask_Config(&hcan1, CAN_FILTER(0) | CAN_FIFO_0 | CAN_STDID | CAN_DATA_TYPE, 0, 0);
-  CAN_Init(&hcan1, Motor_Call_Back);
+  /* 电机驱动：CAN 滤波器 + 启动 + 速度环 PID 参数，细节都在 drv_motor.c 里 */
+  Motor_Init();
 
-  /* 速度环参数：输出即电流指令，范围 ±16384 对应 ±20 A */
-  PID_Init(&Speed_PID,
-           6.0f,       /* Kp */
-           0.15f,      /* Ki */
-           0.0f,       /* Kd：转速信号噪声大，先不加微分 */
-           8000.0f,    /* 积分累加上限 */
-           8000.0f);   /* 输出上限，8000 / 16384 × 20 A ≈ 9.8 A */
+  /* 启动时基：TIM1 以 100 Hz 中断驱动 Motor_Control_Task */
+  Time_Base_Init();
+
+  /* 遥控器接收：USART3 + DMA 双缓冲 + 空闲中断 */
+  DBUS_Init();
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
-  uint32_t Last_Ctrl_Tick = 0;
-
   while (1)
   {
-    uint32_t now = HAL_GetTick();
-
-    /* 10 ms 固定控制周期，即 100 Hz */
-    if (now - Last_Ctrl_Tick >= 10)
-    {
-      Last_Ctrl_Tick = now;
-
-      int16_t cmd;
-
-      if ((Motor1_Online == 0) || (now - Motor1_Last_Rx_Tick > 200))
-      {
-        /* 200 ms 没收到反馈：电调未上电、接线断开或 ID 不匹配，
-           清空 PID 状态并切断输出，避免积分继续累积 */
-        PID_Reset(&Speed_PID);
-        Motor1_Online = 0;
-        cmd = 0;
-      }
-      else
-      {
-        /* 速度环：目标转速与实测转速的偏差 → 电流指令 */
-        cmd = (int16_t)PID_Location_Calc(&Speed_PID, Target_RPM, (float)Motor1_Speed_RPM);
-      }
-
-      CAN1_0x200_Tx_Data[0] = (uint8_t)(cmd >> 8);
-      CAN1_0x200_Tx_Data[1] = (uint8_t)(cmd);
-
-      CAN_Send_Data(&hcan1, 0x200, CAN1_0x200_Tx_Data, 8);
-    }
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
