@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="RM" targetName="RM.elf" />
+    </generated>
+  </component>
+  <component name="CMakeSettings" AUTO_RELOAD="true">
+    <configurations>
+      <configuration PROFILE_NAME="Debug-MinGW (STM32)" ENABLED="true" CONFIG_NAME="Debug" TOOLCHAIN_NAME="MinGW (STM32)" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="059c1c71-4a3e-4b9c-a16c-42fd198bfdd8" name="更改" comment="initial">
+      <change beforePath="$PROJECT_DIR$/.mxproject" beforeDir="false" afterPath="$PROJECT_DIR$/.mxproject" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Inc/motor_pid.h" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Inc/motor_pid.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Inc/stm32f4xx_hal_conf.h" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Inc/stm32f4xx_hal_conf.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Inc/stm32f4xx_it.h" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Inc/stm32f4xx_it.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Src/drv_can.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/drv_can.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Src/gpio.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/gpio.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Src/main.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/main.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Src/motor_pid.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/motor_pid.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Src/stm32f4xx_it.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/stm32f4xx_it.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RM.ioc" beforeDir="false" afterPath="$PROJECT_DIR$/RM.ioc" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug-MinGW (STM32)" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;juniar-best&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/juniar-best/RM.git&quot;,
+    &quot;accountId&quot;: &quot;cae3c966-995c-45f7-8978-2590b18d8232&quot;
+  }
+}</component>
+  <component name="MacroExpansionManager">
+    <option name="directoryName" value="5b7FhiaJ" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000070693064003" />
+      <entry key="MS500" value="1.096775507289077" />
+      <entry key="S2" value="1.795500625223732" />
+      <entry key="S5" value="2.3565372226913075" />
+      <entry key="S10" value="2.64162377690401" />
+      <entry key="S30" value="2.881309518029176" />
+      <entry key="S60" value="3.1999736224429998" />
+      <entry key="M2" value="4.356362721497046" />
+      <entry key="M5" value="7.192575284718692" />
+      <entry key="M10" value="11.2585342189189" />
+      <entry key="M15" value="16.86619825848559" />
+      <entry key="M30" value="42.63153297501955" />
+      <entry key="H1" value="90.57127470804934" />
+      <entry key="H2" value="141.09230602390986" />
+      <entry key="H4" value="178.6042056962821" />
+      <entry key="D1" value="218.78640713774735" />
+      <entry key="W1" value="226.65740023555895" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="8.8771441656982E-249" />
+      <entry key="S5" value="6.016020523479685E-100" />
+      <entry key="S10" value="2.452757738440486E-50" />
+      <entry key="S30" value="2.9054821936563284E-17" />
+      <entry key="S60" value="5.390252500774621E-9" />
+      <entry key="M2" value="7.342355958743599E-5" />
+      <entry key="M5" value="0.02349328605955701" />
+      <entry key="M10" value="0.25923046607801564" />
+      <entry key="M15" value="0.820102984752921" />
+      <entry key="M30" value="3.425486891912222" />
+      <entry key="H1" value="7.785359240067884" />
+      <entry key="H2" value="12.053178388019582" />
+      <entry key="H4" value="15.098701885316862" />
+      <entry key="D1" value="18.280152224516524" />
+      <entry key="W1" value="18.895306876857713" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.021197006943385614" />
+      <entry key="MS500" value="0.49969679711420495" />
+      <entry key="S2" value="1.4179291892739856" />
+      <entry key="S5" value="2.1198124350914225" />
+      <entry key="S10" value="2.4994570924538184" />
+      <entry key="S30" value="2.826846054030826" />
+      <entry key="S60" value="3.166515001761967" />
+      <entry key="M2" value="4.327793571386965" />
+      <entry key="M5" value="7.194473121059248" />
+      <entry key="M10" value="11.502364169315943" />
+      <entry key="M15" value="17.671290465801526" />
+      <entry key="M30" value="46.03654651236142" />
+      <entry key="H1" value="98.3337237874768" />
+      <entry key="H2" value="153.12728016698048" />
+      <entry key="H4" value="193.69129210766096" />
+      <entry key="D1" value="237.064174125735" />
+      <entry key="W1" value="245.55235378344318" />
+    </decayedShown>
+  </component>
+  <component name="Non-shared Debug Profiles">
+    <debug-profiles>
+      <debug-profile>
+        <option name="id" value="b873a94d-8f7d-4132-be00-4373a16df35a" />
+        <option name="type" value="stlink" />
+        <option name="name" value="ST-LINK" />
+        <settings>
+          <gdb>
+            <option name="persistentSession" value="false" />
+          </gdb>
+        </settings>
+      </debug-profile>
+    </debug-profiles>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MsJIdOoltl6tzMtpZreKmaVxz2" />
+  <component name="ProjectStatusUIService"><![CDATA[{
+  "uiKindId": "Widget"
+}]]></component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CidrDebugProfileConversion": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "OpenOCD 下载并运行.RM.elf.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.stm32.stlink.auto.setup": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Clion\CLion 2026.2.2\project\RM\Core\Inc" />
+    </key>
+  </component>
+  <component name="RunManager" selected="OpenOCD 下载并运行.RM.elf">
+    <configuration name="RM.elf" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="RM" TARGET_NAME="RM.elf" CONFIG_NAME="Debug-MinGW (STM32)" RUN_TARGET_PROJECT_NAME="RM" RUN_TARGET_NAME="RM.elf">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RM.elf" type="com.jetbrains.cidr.embedded.openocd.conf.type" factoryName="com.jetbrains.cidr.embedded.openocd.conf.factory" nameIsGenerated="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="RM" TARGET_NAME="RM.elf" CONFIG_NAME="Debug-MinGW (STM32)" version="1" RUN_TARGET_PROJECT_NAME="RM" RUN_TARGET_NAME="RM.elf">
+      <openocd version="1" gdb-port="3333" telnet-port="4444" board-config="D:\Clion\CLion 2026.2.2\CFJ_STM32\stm32f4.cfg" reset-type="INIT" download-type="UPDATED_ONLY">
+        <debugger kind="GDB" isBundled="true" />
+      </openocd>
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="CMake 应用程序.RM.elf" />
+      <item itemvalue="OpenOCD 下载并运行.RM.elf" />
+    </list>
+  </component>
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;OpenOCD 下载并运行.RM.elf&quot;,
+        &quot;cmake&quot;: &quot;CMakeBuildProfile:Debug-MinGW (STM32)&quot;
+      },
+      &quot;second&quot;: &quot;b873a94d-8f7d-4132-be00-4373a16df35a&quot;
+    },
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake 应用程序.RM.elf&quot;,
+        &quot;cmake&quot;: &quot;CMakeBuildProfile:Debug-MinGW (STM32)&quot;
+      },
+      &quot;second&quot;: &quot;b873a94d-8f7d-4132-be00-4373a16df35a&quot;
+    }
+  ],
+  &quot;modificationCount&quot;: 6
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="059c1c71-4a3e-4b9c-a16c-42fd198bfdd8" name="更改" comment="" />
+      <created>1796133264578</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796133264578</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+    <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="initial" />
+    <option name="LAST_COMMIT_MESSAGE" value="initial" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
