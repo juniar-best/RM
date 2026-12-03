@@ -28,17 +28,22 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="059c1c71-4a3e-4b9c-a16c-42fd198bfdd8" name="更改" comment="initial">
-      <change beforePath="$PROJECT_DIR$/.mxproject" beforeDir="false" afterPath="$PROJECT_DIR$/.mxproject" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Core/Inc/motor_pid.h" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Inc/motor_pid.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Core/Inc/stm32f4xx_hal_conf.h" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Inc/stm32f4xx_hal_conf.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Core/Inc/stm32f4xx_it.h" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Inc/stm32f4xx_it.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Core/Src/drv_can.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/drv_can.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Core/Src/gpio.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/gpio.c" afterDir="false" />
+    <list default="true" id="059c1c71-4a3e-4b9c-a16c-42fd198bfdd8" name="更改" comment="add">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Inc/dbus_rc.h" beforeDir="false" afterPath="$PROJECT_DIR$/USER/Device/Inc/dbus_rc.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Inc/drv_can.h" beforeDir="false" afterPath="$PROJECT_DIR$/USER/Driver/Inc/drv_can.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Inc/drv_motor.h" beforeDir="false" afterPath="$PROJECT_DIR$/USER/Driver/Inc/drv_motor.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Inc/dvc_vofa.h" beforeDir="false" afterPath="$PROJECT_DIR$/USER/Device/Inc/dvc_vofa.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Inc/motor_pid.h" beforeDir="false" afterPath="$PROJECT_DIR$/USER/Algorithm/Inc/motor_pid.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Inc/time_base.h" beforeDir="false" afterPath="$PROJECT_DIR$/USER/Driver/Inc/time_base.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Src/dbus_rc.c" beforeDir="false" afterPath="$PROJECT_DIR$/USER/Device/Src/dbus_rc.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Src/drv_can.c" beforeDir="false" afterPath="$PROJECT_DIR$/USER/Driver/Scr/drv_can.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Src/drv_motor.c" beforeDir="false" afterPath="$PROJECT_DIR$/USER/Driver/Scr/drv_motor.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Src/dvc_vofa.c" beforeDir="false" afterPath="$PROJECT_DIR$/USER/Device/Src/dvc_vofa.c" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Core/Src/main.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/main.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Core/Src/motor_pid.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/motor_pid.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Src/motor_pid.c" beforeDir="false" afterPath="$PROJECT_DIR$/USER/Algorithm/Scr/motor_pid.c" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Core/Src/stm32f4xx_it.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/stm32f4xx_it.c" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/RM.ioc" beforeDir="false" afterPath="$PROJECT_DIR$/RM.ioc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Src/time_base.c" beforeDir="false" afterPath="$PROJECT_DIR$/USER/Driver/Scr/time_base.c" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -73,61 +78,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000070693064003" />
-      <entry key="MS500" value="1.096775507289077" />
-      <entry key="S2" value="1.795500625223732" />
-      <entry key="S5" value="2.3565372226913075" />
-      <entry key="S10" value="2.64162377690401" />
-      <entry key="S30" value="2.881309518029176" />
-      <entry key="S60" value="3.1999736224429998" />
-      <entry key="M2" value="4.356362721497046" />
-      <entry key="M5" value="7.192575284718692" />
-      <entry key="M10" value="11.2585342189189" />
-      <entry key="M15" value="16.86619825848559" />
-      <entry key="M30" value="42.63153297501955" />
-      <entry key="H1" value="90.57127470804934" />
-      <entry key="H2" value="141.09230602390986" />
-      <entry key="H4" value="178.6042056962821" />
-      <entry key="D1" value="218.78640713774735" />
-      <entry key="W1" value="226.65740023555895" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.000000008698178" />
+      <entry key="S30" value="1.0057078691140449" />
+      <entry key="S60" value="1.167980194162594" />
+      <entry key="M2" value="1.9152338941955733" />
+      <entry key="M5" value="3.5343151732562523" />
+      <entry key="M10" value="4.569630376751222" />
+      <entry key="M15" value="5.143281217757049" />
+      <entry key="M30" value="9.576149631136154" />
+      <entry key="H1" value="33.85229196235419" />
+      <entry key="H2" value="84.48791533922355" />
+      <entry key="H4" value="139.25953188168663" />
+      <entry key="D1" value="214.36993115539136" />
+      <entry key="W1" value="231.08351598924162" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="8.8771441656982E-249" />
-      <entry key="S5" value="6.016020523479685E-100" />
-      <entry key="S10" value="2.452757738440486E-50" />
-      <entry key="S30" value="2.9054821936563284E-17" />
-      <entry key="S60" value="5.390252500774621E-9" />
-      <entry key="M2" value="7.342355958743599E-5" />
-      <entry key="M5" value="0.02349328605955701" />
-      <entry key="M10" value="0.25923046607801564" />
-      <entry key="M15" value="0.820102984752921" />
-      <entry key="M30" value="3.425486891912222" />
-      <entry key="H1" value="7.785359240067884" />
-      <entry key="H2" value="12.053178388019582" />
-      <entry key="H4" value="15.098701885316862" />
-      <entry key="D1" value="18.280152224516524" />
-      <entry key="W1" value="18.895306876857713" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="3.639262480402457E-233" />
+      <entry key="S30" value="3.3138877476919865E-78" />
+      <entry key="S60" value="1.8204086786897056E-39" />
+      <entry key="M2" value="4.266928142368352E-20" />
+      <entry key="M5" value="1.8908441067004334E-8" />
+      <entry key="M10" value="2.3256374881949082E-4" />
+      <entry key="M15" value="0.007628498145899734" />
+      <entry key="M30" value="0.3303753499943839" />
+      <entry key="H1" value="2.417805271636809" />
+      <entry key="H2" value="6.7169623774205816" />
+      <entry key="H4" value="11.271332879162541" />
+      <entry key="D1" value="17.410814384092195" />
+      <entry key="W1" value="18.764240442658128" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.021197006943385614" />
-      <entry key="MS500" value="0.49969679711420495" />
-      <entry key="S2" value="1.4179291892739856" />
-      <entry key="S5" value="2.1198124350914225" />
-      <entry key="S10" value="2.4994570924538184" />
-      <entry key="S30" value="2.826846054030826" />
-      <entry key="S60" value="3.166515001761967" />
-      <entry key="M2" value="4.327793571386965" />
-      <entry key="M5" value="7.194473121059248" />
-      <entry key="M10" value="11.502364169315943" />
-      <entry key="M15" value="17.671290465801526" />
-      <entry key="M30" value="46.03654651236142" />
-      <entry key="H1" value="98.3337237874768" />
-      <entry key="H2" value="153.12728016698048" />
-      <entry key="H4" value="193.69129210766096" />
-      <entry key="D1" value="237.064174125735" />
-      <entry key="W1" value="245.55235378344318" />
+      <entry key="MS100" value="0.7955364837549187" />
+      <entry key="MS500" value="0.9552829363824373" />
+      <entry key="S2" value="0.9886282245671552" />
+      <entry key="S5" value="0.9954356769359717" />
+      <entry key="S10" value="0.9977152336613869" />
+      <entry key="S30" value="1.0043082904292917" />
+      <entry key="S60" value="1.1587548276326112" />
+      <entry key="M2" value="1.8916950472063616" />
+      <entry key="M5" value="3.5088753268953234" />
+      <entry key="M10" value="4.552115327097193" />
+      <entry key="M15" value="5.137561783423394" />
+      <entry key="M30" value="9.89717192227206" />
+      <entry key="H1" value="36.25908273292388" />
+      <entry key="H2" value="91.19272830598125" />
+      <entry key="H4" value="150.52117740147628" />
+      <entry key="D1" value="231.77830238608308" />
+      <entry key="W1" value="249.84738102666438" />
     </decayedShown>
   </component>
   <component name="Non-shared Debug Profiles">
@@ -149,57 +154,56 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3MsJIdOoltl6tzMtpZreKmaVxz2" />
-  <component name="ProjectStatusUIService"><![CDATA[{
-  "uiKindId": "Widget"
-}]]></component>
+  <component name="ProjectStatusUIService">{
+  &quot;uiKindId&quot;: &quot;Widget&quot;
+}</component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "CidrDebugProfileConversion": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "OpenOCD 下载并运行.RM.elf.executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.RadMigrateCodeStyle": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.stm32.stlink.auto.setup": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cf.first.check.clang-format": "false",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "junie.onboarding.icon.badge.shown": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "preferences.lookFeel",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;OpenOCD 下载并运行.RM.elf.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.stm32.stlink.auto.setup&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="D:\Clion\CLion 2026.2.2\project\RM\Core\Inc" />
+      <recent name="D:\Clion\CLion 2026.2.2\project\RM\USER\Driver\Inc" />
+      <recent name="D:\Clion\CLion 2026.2.2\project\RM\USER\Driver\Scr" />
+      <recent name="D:\Clion\CLion 2026.2.2\project\RM\USER\Algorithm\Scr" />
+      <recent name="D:\Clion\CLion 2026.2.2\project\RM\USER\Algorithm\Inc" />
+      <recent name="D:\Clion\CLion 2026.2.2\project\RM\USER\Device\Inc" />
     </key>
   </component>
   <component name="RunManager" selected="OpenOCD 下载并运行.RM.elf">
     <configuration name="RM.elf" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="RM" TARGET_NAME="RM.elf" CONFIG_NAME="Debug-MinGW (STM32)" RUN_TARGET_PROJECT_NAME="RM" RUN_TARGET_NAME="RM.elf">
-      <method v="2">
-        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
       <method v="2">
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
       </method>
@@ -257,7 +261,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="initial" />
-    <option name="LAST_COMMIT_MESSAGE" value="initial" />
+    <MESSAGE value="add" />
+    <option name="LAST_COMMIT_MESSAGE" value="add" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

@@ -12,10 +12,10 @@
   ******************************************************************************
   */
 
-#include "drv_motor.h"
+#include "../Inc/drv_motor.h"
 
-#include "dbus_rc.h"
-#include "motor_pid.h"
+#include "../../Device/Inc/dbus_rc.h"
+#include "../../Algorithm/Inc/motor_pid.h"
 #include "time_base.h"
 
 /* PID 调用周期由时基决定，避免两处各写一个 0.01 而对不上 */

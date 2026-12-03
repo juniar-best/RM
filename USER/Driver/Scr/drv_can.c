@@ -14,7 +14,7 @@
 
 /* Includes ------------------------------------------------------------------*/
 
-#include "drv_can.h"
+#include "../Inc/drv_can.h"
 
 #include <stdint.h>
 
@@ -30,15 +30,7 @@ struct Struct_CAN_Manage_Object CAN1_Manage_Object = {0};
 struct Struct_CAN_Manage_Object CAN2_Manage_Object = {0};
 
 // CAN通信发送缓冲区
-uint8_t CAN1_0x1ff_Tx_Data[8];
 uint8_t CAN1_0x200_Tx_Data[8];
-uint8_t CAN1_0x2ff_Tx_Data[8];
-
-uint8_t CAN2_0x1ff_Tx_Data[8];
-uint8_t CAN2_0x200_Tx_Data[8];
-uint8_t CAN2_0x2ff_Tx_Data[8];
-
-uint8_t CAN1_0x220_Tx_Data[8];
 
 /* Private function declarations ---------------------------------------------*/
 
@@ -149,34 +141,6 @@ uint8_t CAN_Send_Data(CAN_HandleTypeDef *hcan, uint16_t ID, uint8_t *Data, uint1
     tx_header.DLC = Length;
 
     return (HAL_CAN_AddTxMessage(hcan, &tx_header, Data, &used_mailbox));
-}
-
-/**
- * @brief CAN的TIM定时器中断发送回调函数
- *
- */
-void TIM_CAN_PeriodElapsedCallback()
-{
-    static int mod10 = 0;
-
-    mod10++;
-
-    // CAN1电机
-    CAN_Send_Data(&hcan1, 0x1ff, CAN1_0x1ff_Tx_Data, 8);
-    CAN_Send_Data(&hcan1, 0x200, CAN1_0x200_Tx_Data, 8);
-    CAN_Send_Data(&hcan1, 0x2ff, CAN1_0x2ff_Tx_Data, 8);
-
-    // CAN2电机
-    CAN_Send_Data(&hcan2, 0x1ff, CAN2_0x1ff_Tx_Data, 8);
-    CAN_Send_Data(&hcan2, 0x200, CAN2_0x200_Tx_Data, 8);
-    CAN_Send_Data(&hcan2, 0x2ff, CAN2_0x2ff_Tx_Data, 8);
-
-    if (mod10 == 10 - 1)
-    {
-        mod10 = 0;
-        //CAN1超级电容
-        CAN_Send_Data(&hcan1, 0x220, CAN1_0x220_Tx_Data, 8);
-    }
 }
 
 /**

@@ -26,9 +26,9 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-#include "drv_motor.h"
-#include "time_base.h"
-#include "dbus_rc.h"
+#include "../../USER/Driver/Inc/drv_motor.h"
+#include "../../USER/Driver/Inc/time_base.h"
+#include "../../USER/Device/Inc/dbus_rc.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -97,7 +97,7 @@ int main(void)
   MX_USART3_UART_Init();
   MX_USART1_UART_Init();
   /* USER CODE BEGIN 2 */
-  /* 电机驱动：CAN 滤波器 + 启动 + 速度环 PID 参数，细节都在 drv_motor.c 里 */
+  /* 电机驱动：CAN 滤波器 + 启动 + 速度环 PID 参数. */
   Motor_Init();
 
   /* 启动时基：TIM1 以 100 Hz 中断驱动 Motor_Control_Task */

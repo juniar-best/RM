@@ -4,12 +4,8 @@
 
 /**
  * @file drv_can.h
- * @author yssickjgd (1345578933@qq.com)
- * @brief 仿照SCUT-Robotlab改写的CAN通信初始化与配置流程
- * @version 0.1
- * @date 2022-08-02
  *
- * @copyright USTC-RoboWalker (c) 2022
+ * @brief CAN通信初始化与配置流程
  *
  */
 
@@ -74,15 +70,7 @@ extern CAN_HandleTypeDef hcan2;
 extern struct Struct_CAN_Manage_Object CAN1_Manage_Object;
 extern struct Struct_CAN_Manage_Object CAN2_Manage_Object;
 
-extern uint8_t CAN1_0x1ff_Tx_Data[];
 extern uint8_t CAN1_0x200_Tx_Data[];
-extern uint8_t CAN1_0x2ff_Tx_Data[];
-
-extern uint8_t CAN2_0x1ff_Tx_Data[];
-extern uint8_t CAN2_0x200_Tx_Data[];
-extern uint8_t CAN2_0x2ff_Tx_Data[];
-
-extern uint8_t CAN1_0x220_Tx_Data[];
 
 /* Exported function declarations ---------------------------------------------*/
 
@@ -92,9 +80,5 @@ void CAN_Filter_Mask_Config(CAN_HandleTypeDef *hcan, uint8_t Object_Para, uint32
 
 uint8_t CAN_Send_Data(CAN_HandleTypeDef *hcan, uint16_t ID, uint8_t *Data, uint16_t Length);
 
-void TIM_CAN_PeriodElapsedCallback();
-
 #endif
-
-/************************ COPYRIGHT(C) USTC-ROBOWALKER **************************/
 

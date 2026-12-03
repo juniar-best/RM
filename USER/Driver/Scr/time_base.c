@@ -17,11 +17,11 @@
   ******************************************************************************
   */
 
-#include "time_base.h"
+#include "../Inc/time_base.h"
 
 #include "tim.h"
-#include "drv_motor.h"
-#include "dvc_vofa.h"
+#include "../Inc/drv_motor.h"
+#include "../../Device/Inc/dvc_vofa.h"
 
 static uint32_t Time_Base_Tick = 0;        //ms
 
